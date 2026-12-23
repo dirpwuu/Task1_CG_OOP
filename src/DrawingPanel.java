@@ -17,7 +17,21 @@ public class DrawingPanel extends JPanel {
 
     private void initScene(int width, int height) {
         sceneObjects.add(new LandscapeBackground(width, height));
+
+        sceneObjects.add(new Cloud(100, 130));
+        sceneObjects.add(new Cloud(500, 150));
+        sceneObjects.add(new Cloud(350, 90));
+
+        sceneObjects.add(new Chamomile(120, 420));
+        sceneObjects.add(new Chamomile(220, 470));
+        sceneObjects.add(new Chamomile(70, 490));
+        sceneObjects.add(new Chamomile(620, 440));
+        sceneObjects.add(new Chamomile(720, 480));
+        sceneObjects.add(new Chamomile(550, 510));
+
+        sceneObjects.add(new Cat(280, 200));
     }
+
     @Override
     protected void paintComponent(Graphics g) {
         super.paintComponent(g);
